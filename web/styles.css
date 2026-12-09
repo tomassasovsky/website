@@ -621,7 +621,7 @@ button:disabled { cursor: not-allowed; }
   line-height: 1.45;
   margin-bottom: 1.1rem;
 }
-.about-text { color: var(--text-2); font-size: 0.975rem; line-height: 1.85; max-width: 62ch; }
+.about-text { color: var(--text-2); font-size: 0.975rem; line-height: 1.85; max-width: 55ch; }
 .about-text p { text-wrap: pretty; }
 .about-text p + p { margin-top: 1rem; }
 .about-portrait {
@@ -731,7 +731,7 @@ button:disabled { cursor: not-allowed; }
 .tcard__role { font-size: 0.75rem; color: var(--text-muted); line-height: 1.4; }
 .tcard__author { font-size: 0.875rem; font-weight: 700; }
 .tcard__link { font-size: 0.75rem; color: var(--text-muted); }
-.tcard__body { margin: 0 0 1.75rem; font-size: 0.975rem; color: var(--text-2); line-height: 1.85; max-width: 62ch; }
+.tcard__body { margin: 0 0 1.75rem; font-size: 0.975rem; color: var(--text-2); line-height: 1.85; max-width: 55ch; }
 .tcard__body p { text-wrap: pretty; }
 .tcard__body p + p { margin-top: 1rem; }
 .tcarousel__controls { display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; }

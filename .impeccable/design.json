@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "northStar": "Cyanotype Drafting Folio",
+  "motion": {
+    "hero-plane": "1.1s cubic-bezier(0.22, 1, 0.36, 1) scale settle",
+    "hero-title": "0.85s cubic-bezier(0.22, 1, 0.36, 1) fade-up",
+    "work-hover": "180–420ms lift + image scale",
+    "reducedMotion": "disable entrance/hover transform; outline emphasis on plates"
+  },
+  "shadows": {
+    "plate": "0 10px 28px rgb(16 35 58 / 10%)",
+    "plateHover": "0 16px 36px rgb(16 35 58 / 16%)"
+  },
+  "breakpoints": {
+    "sm": "380px",
+    "md": "700px",
+    "lg": "960px"
+  },
+  "rules": [
+    "No eyebrow/kicker labels above headings",
+    "Work imagery leads the first viewport",
+    "Copper reserved for primary actions",
+    "Dark and light themes both first-class"
+  ]
+}
