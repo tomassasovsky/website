@@ -91,7 +91,6 @@ class _ProjectsClientSectionState extends State<ProjectsClientSection> {
       div(classes: 'container', [
         div(classes: 'section', [
           div(classes: 'section-header', [
-            p(classes: 'section-label', [.text(s.portfolioLabel)]),
             h1(classes: 'section-title', [.text(s.projectsHeading)]),
             p(classes: 'section-subtitle', [
               .text(s.projectsSubtitle(projectCount: projects.length)),

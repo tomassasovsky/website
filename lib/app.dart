@@ -7,6 +7,7 @@ import 'components/nav_bar.dart';
 import 'l10n/generated/strings.g.dart';
 import 'l10n/locale_codec.dart';
 import 'l10n/locale_scope.dart';
+import 'l10n/paths.dart';
 import 'pages/book_meeting_page.dart';
 import 'pages/contact_page.dart';
 import 'pages/home_page.dart';
@@ -83,6 +84,26 @@ class App extends StatelessComponent {
   Component build(BuildContext context) {
     return Router(
       redirect: _ensureLocalePrefix,
+      errorBuilder: (context, state) {
+        final segments = Uri.parse(state.location).pathSegments;
+        final locale = segments.isNotEmpty
+            ? (localeFromPathSegment(segments.first) ?? AppLocale.en)
+            : AppLocale.en;
+        final home = AppPaths.home(locale);
+        return div(classes: 'page not-found', [
+          div(classes: 'container', [
+            div(classes: 'not-found__inner', [
+              h1(classes: 'not-found__title', [.text('Page not found')]),
+              p(classes: 'not-found__body', [
+                .text('That URL is not part of this site. Head home to keep browsing.'),
+              ]),
+              div(classes: 'not-found__actions', [
+                a(href: home, classes: 'btn btn-primary', [.text('Back home')]),
+              ]),
+            ]),
+          ]),
+        ]);
+      },
       routes: [
         ShellRoute(
           builder: (context, state, child) {

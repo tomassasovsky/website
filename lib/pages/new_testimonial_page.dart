@@ -24,7 +24,6 @@ class NewTestimonialPage extends StatelessComponent {
           div(classes: 'section', [
             // ── Header ────────────────────────────────────────────────────────
             div(classes: 'section-header', [
-              p(classes: 'section-label', [.text(s.sectionTestimonials)]),
               h1(classes: 'section-title', [.text(s.testiPageHeading)]),
               p(classes: 'section-subtitle', [.text(s.testiPageSubtitle)]),
             ]),

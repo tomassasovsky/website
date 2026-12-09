@@ -500,12 +500,20 @@ button:disabled { cursor: not-allowed; }
 .tcard-item--active { visibility: visible; pointer-events: auto; }
 .tcard__body {
   margin: 0 0 2rem;
+  max-width: 48ch;
   font-size: clamp(1.125rem, 2vw, 1.375rem);
   color: var(--text);
   line-height: 1.55;
   letter-spacing: -0.02em;
 }
 .tcard__body p + p { margin-top: 1rem; }
+.testimonial-example .tcard__body {
+  max-width: 46ch;
+  font-size: 1rem;
+  line-height: 1.7;
+  letter-spacing: -0.01em;
+  margin-bottom: 0;
+}
 .tcard__meta {
   display: flex;
   flex-wrap: wrap;
@@ -616,6 +624,7 @@ button:disabled { cursor: not-allowed; }
   border-radius: 3px;
 }
 .project-card__desc {
+  max-width: 44ch;
   font-size: 0.875rem;
   color: var(--text-2);
   line-height: 1.75;
@@ -674,7 +683,40 @@ body:has(.project-modal-backdrop) { overflow: hidden; }
   letter-spacing: -0.035em;
   overflow-wrap: anywhere;
 }
-.project-modal__desc { color: var(--text-2); font-size: 0.9375rem; line-height: 1.85; }
+.project-modal__desc {
+  max-width: 52ch;
+  color: var(--text-2);
+  font-size: 0.9375rem;
+  line-height: 1.85;
+}
+.not-found {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+.not-found__inner {
+  max-width: 36rem;
+  padding: clamp(3rem, 8vw, 5rem) 0;
+}
+.not-found__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 550;
+  letter-spacing: -0.035em;
+  margin-bottom: 1rem;
+}
+.not-found__body {
+  max-width: 42ch;
+  color: var(--text-2);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin-bottom: 2rem;
+}
+.not-found__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.25rem;
+}
 
 /* Contact */
 .contact-layout {
@@ -691,8 +733,21 @@ body:has(.project-modal-backdrop) { overflow: hidden; }
 }
 .contact-card { min-width: 0; }
 .contact-card__title { font-size: 1.0625rem; font-weight: 550; margin-bottom: 0.625rem; }
-.contact-card__desc { color: var(--text-2); font-size: 0.875rem; line-height: 1.8; margin-bottom: 1.5rem; }
+.contact-card__desc {
+  max-width: 48ch;
+  color: var(--text-2);
+  font-size: 0.875rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
 .contact-card__desc p + p { margin-top: 0.5rem; }
+.section-subtitle {
+  max-width: 48ch;
+  color: var(--text-2);
+  font-size: 1rem;
+  line-height: 1.65;
+  margin: -1rem 0 2rem;
+}
 .contact-form { display: flex; flex-direction: column; }
 .form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .form-group { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.25rem; }

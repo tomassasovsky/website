@@ -19,7 +19,6 @@ class ContactPage extends StatelessComponent {
         div(classes: 'container', [
           div(classes: 'section', [
             div(classes: 'section-header', [
-              p(classes: 'section-label', [.text(s.contactGetInTouch)]),
               h1(classes: 'section-title', [.text(s.contactHeading)]),
               p(classes: 'section-subtitle', [.text(s.contactSubtitle)]),
             ]),
