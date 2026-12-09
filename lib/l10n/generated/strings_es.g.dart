@@ -388,6 +388,11 @@ class AppLocalizationsEs extends AppLocalizations
   String get proj15Desc =>
       'Skill de Claude y regla de Cursor para generar tarjetas de portada 1920×1080 coherentes para proyectos de software. Impone un layout fijo de portfolio mientras la IA elige paleta y marca procedural por proyecto — con render en Pillow e instrucciones de instalación para Claude Code y Cursor.';
   @override
+  String get proj16Title => 'Segno';
+  @override
+  String get proj16Desc =>
+      'Un looper en vivo: consola de piso con diez footswitches y dos pantallas, motor de audio nativo en C e interfaz Flutter en una Raspberry Pi 5. Grabá y superponé frases con los pies — hardware, firmware, imagen Yocto y software open source diseñados como un solo producto.';
+  @override
   String get testiPageTitle => 'Dejar un testimonio — Tomás Sasovsky';
   @override
   String get testiPageHeading => 'Dejar un testimonio';
@@ -701,6 +706,9 @@ extension on AppLocalizationsEs {
       'proj15Title' => 'project-cover',
       'proj15Desc' =>
         'Skill de Claude y regla de Cursor para generar tarjetas de portada 1920×1080 coherentes para proyectos de software. Impone un layout fijo de portfolio mientras la IA elige paleta y marca procedural por proyecto — con render en Pillow e instrucciones de instalación para Claude Code y Cursor.',
+      'proj16Title' => 'Segno',
+      'proj16Desc' =>
+        'Un looper en vivo: consola de piso con diez footswitches y dos pantallas, motor de audio nativo en C e interfaz Flutter en una Raspberry Pi 5. Grabá y superponé frases con los pies — hardware, firmware, imagen Yocto y software open source diseñados como un solo producto.',
       'testiPageTitle' => 'Dejar un testimonio — Tomás Sasovsky',
       'testiPageHeading' => 'Dejar un testimonio',
       'testiPageSubtitle' =>

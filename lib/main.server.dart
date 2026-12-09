@@ -36,9 +36,9 @@ void main() {
       lang: 'en',
       styles: [
         css.import(
-          'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Instrument+Serif:ital@0;1&display=swap',
+          'https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;550;600;700&display=swap',
         ),
-        css.import('/styles.css?v=10'),
+        css.import('/styles.css?v=21'),
       ],
       body: ProviderScope(
         sync: [projectsFilterProvider.syncWith(kProjectsFilterSyncId)],

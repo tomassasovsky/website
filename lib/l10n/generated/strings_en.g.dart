@@ -536,6 +536,13 @@ class AppLocalizations with BaseTranslations<AppLocale, AppLocalizations> {
   String get proj15Desc =>
       'A Claude skill and Cursor rule for generating consistent 1920×1080 cover cards for software projects. Enforces a fixed portfolio layout while the AI picks a fresh palette and procedural mark per project — with Pillow rendering and install docs for Claude Code and Cursor.';
 
+  /// en: 'Segno'
+  String get proj16Title => 'Segno';
+
+  /// en: 'A live looping appliance: a floor console with ten footswitches and two screens, a native C audio engine, and a Flutter interface on a Raspberry Pi 5. Record and layer phrases with your feet — hardware, firmware, Yocto image, and open-source software designed as one product.'
+  String get proj16Desc =>
+      'A live looping appliance: a floor console with ten footswitches and two screens, a native C audio engine, and a Flutter interface on a Raspberry Pi 5. Record and layer phrases with your feet — hardware, firmware, Yocto image, and open-source software designed as one product.';
+
   /// en: 'Leave a Testimonial — Tomás Sasovsky'
   String get testiPageTitle => 'Leave a Testimonial — Tomás Sasovsky';
 
@@ -898,6 +905,9 @@ extension on AppLocalizations {
       'proj15Title' => 'project-cover',
       'proj15Desc' =>
         'A Claude skill and Cursor rule for generating consistent 1920×1080 cover cards for software projects. Enforces a fixed portfolio layout while the AI picks a fresh palette and procedural mark per project — with Pillow rendering and install docs for Claude Code and Cursor.',
+      'proj16Title' => 'Segno',
+      'proj16Desc' =>
+        'A live looping appliance: a floor console with ten footswitches and two screens, a native C audio engine, and a Flutter interface on a Raspberry Pi 5. Record and layer phrases with your feet — hardware, firmware, Yocto image, and open-source software designed as one product.',
       'testiPageTitle' => 'Leave a Testimonial — Tomás Sasovsky',
       'testiPageHeading' => 'Leave a testimonial',
       'testiPageSubtitle' =>

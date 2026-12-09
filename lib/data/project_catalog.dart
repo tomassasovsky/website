@@ -3,7 +3,7 @@ library;
 
 import 'link_kind.dart';
 
-/// Link targets for each portfolio project (order matches `proj0…proj15` in ARB).
+/// Link targets for each portfolio project (order matches `proj0…proj16` in ARB).
 final List<ProjectShell> projectShells = [
   (
     tech: ['Flutter', 'Dart', 'Node.js', 'Bun'],
@@ -167,6 +167,17 @@ final List<ProjectShell> projectShells = [
     unreleased: false,
     links: [
       (LinkKind.github, 'https://github.com/tomassasovsky/project-cover'),
+    ],
+  ),
+  (
+    tech: ['Flutter', 'Dart', 'C', 'Yocto', 'RP2350'],
+    image: '/assets/images/segno-portfolio-cover.jpg',
+    imageFit: 'cover',
+    categories: ['apps'],
+    unreleased: true,
+    links: [
+      (LinkKind.website, 'https://segno.aquiles.dev'),
+      (LinkKind.github, 'https://github.com/tomassasovsky/segno'),
     ],
   ),
 ];

@@ -104,7 +104,7 @@ class App extends StatelessComponent {
                   // Inline script: apply stored theme immediately to prevent flash
                   script(
                     content:
-                        "(function(){var t='light';try{if(localStorage.getItem('theme')==='dark')t='dark';}catch(e){}document.documentElement.setAttribute('data-theme',t);})();",
+                        "(function(){var t='dark';try{var s=localStorage.getItem('theme');if(s==='light'||s==='dark')t=s;}catch(e){}document.documentElement.setAttribute('data-theme',t);})();",
                   ),
                   // Favicon (svg for modern browsers; ico for legacy / auto-requests)
                   link(rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg'),

@@ -44,6 +44,7 @@ String _projectTitle(AppLocalizations t, int i) {
     13 => t.proj13Title,
     14 => t.proj14Title,
     15 => t.proj15Title,
+    16 => t.proj16Title,
     _ => throw RangeError('project index $i'),
   };
 }
@@ -66,12 +67,13 @@ String _projectDesc(AppLocalizations t, int i) {
     13 => t.proj13Desc,
     14 => t.proj14Desc,
     15 => t.proj15Desc,
+    16 => t.proj16Desc,
     _ => throw RangeError('project index $i'),
   };
 }
 
 List<Project> loadProjects(AppLocalizations t) {
-  assert(projectShells.length == 16);
+  assert(projectShells.length == 17);
   return [
     for (var i = 0; i < projectShells.length; i++) _projectAt(t, i),
   ];
