@@ -35,10 +35,7 @@ void main() {
       title: 'Tomás Sasovsky',
       lang: 'en',
       styles: [
-        css.import(
-          'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Instrument+Serif:ital@0;1&display=swap',
-        ),
-        css.import('/styles.css?v=10'),
+        css.import('/styles.css?v=12'),
       ],
       body: ProviderScope(
         sync: [projectsFilterProvider.syncWith(kProjectsFilterSyncId)],
