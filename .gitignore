@@ -33,3 +33,10 @@ lib/main.server.options.dart
 .dart_tool/
 
 .taste-skill/chrome-shots/
+.taste-skill/chrome-check/
+.taste-skill/chrome-shots/
+.agents/
+skills-lock.json
+.cursor/
+.grok/
+PRODUCT.md

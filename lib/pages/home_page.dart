@@ -348,14 +348,14 @@ class _ServicesSection extends StatelessComponent {
     return section(
       id: 'services-section',
       classes: 'section home-services',
-      attributes: const {'aria-labelledby': 'services-h', 'style': '--h: 2'},
+      attributes: const {'aria-labelledby': 'services-h', 'style': '--h: 1'},
       [
         div(classes: 'wrap grid grid--top', [
           div(classes: 'span-5', [
             p(classes: 't-label', [.text(sectionServices)]),
             h2(id: 'services-h', [.text(sectionWhatIDo)]),
             div(classes: 'services-grid', [
-              for (var i = 0; i < services.length && i < 4; i++)
+              for (var i = 0; i < services.length && i < 3; i++)
                 div(classes: 'service-card', [
                   span(classes: 'service-card__number', [.text((i + 1).toString().padLeft(2, '0'))]),
                   div([
@@ -366,7 +366,7 @@ class _ServicesSection extends StatelessComponent {
             ]),
           ]),
           div(classes: 'span-6 start-7', [
-            div(classes: 'home-services__visual m-zoom', [
+            div(classes: 'home-services__visual m-zoom fill', [
               img(
                 src: visualSrc,
                 alt: visualAlt,

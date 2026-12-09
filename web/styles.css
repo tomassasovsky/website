@@ -220,9 +220,11 @@ main { min-width: 0; }
 }
 .home-services__visual {
   border-radius: var(--r-lg); overflow: clip; background: var(--surface);
-  aspect-ratio: 4 / 5; max-height: 560px;
+  aspect-ratio: 4 / 5; max-height: min(560px, var(--ly-fit, 560px));
+  width: 100%;
 }
 .home-services__visual img { width: 100%; height: 100%; object-fit: cover; }
+.closing__cta .close__media { overflow: clip; isolation: isolate; }
 
 /* Clients + stacked quotes (no carousel) */
 .clients-row {
