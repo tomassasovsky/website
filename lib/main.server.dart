@@ -35,7 +35,7 @@ void main() {
       title: 'Tomás Sasovsky',
       lang: 'en',
       styles: [
-        css.import('/styles.css?v=12'),
+        css.import('/styles.css?v=13'),
       ],
       body: ProviderScope(
         sync: [projectsFilterProvider.syncWith(kProjectsFilterSyncId)],

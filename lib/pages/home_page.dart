@@ -43,7 +43,13 @@ class HomePage extends StatelessComponent {
           _SelectedWork(
             title: s.selectedWork,
             viewAll: s.viewAllProjects,
-            projects: projects.take(2).toList(),
+            projects: projects
+                .asMap()
+                .entries
+                .where((e) => e.value.image != null && e.value.image!.isNotEmpty)
+                .take(3)
+                .map((e) => (project: e.value, index: e.key))
+                .toList(),
             projectsHref: AppPaths.projects(locale),
           ),
           hr(classes: 'divider'),
@@ -117,17 +123,17 @@ class _Hero extends StatelessComponent {
       ]),
       div(classes: 'hero__frame container', [
         div(classes: 'hero__title-block', [
-          h1(classes: 'hero__name', [.text(siteName)]),
-          p(classes: 'hero__headline', [.text(headline)]),
-          p(classes: 'hero__supporting', [.text(supporting)]),
-          div(classes: 'hero__actions', [
+          h1(classes: 'hero__name hero__enter hero__enter--1', [.text(siteName)]),
+          p(classes: 'hero__headline hero__enter hero__enter--2', [.text(headline)]),
+          p(classes: 'hero__supporting hero__enter hero__enter--3', [.text(supporting)]),
+          div(classes: 'hero__actions hero__enter hero__enter--4', [
             a(href: projectsHref, classes: 'btn btn-primary', [.text(secondaryCta)]),
             a(href: contactHref, classes: 'btn btn-ghost', [.text(primaryCta)]),
           ]),
         ]),
         a(
           href: featuredHref,
-          classes: 'hero__plate-link',
+          classes: 'hero__plate-link hero__enter hero__enter--5',
           attributes: {'aria-label': featured.title},
           [
             span(classes: 'hero__plate-meta', [
@@ -166,32 +172,36 @@ class _AboutSection extends StatelessComponent {
 
   @override
   Component build(BuildContext context) {
-    return div(classes: 'section section--split', [
-      div(classes: 'section-header', [
-        h2(classes: 'section-title', [.text(sectionWhoIAm)]),
-        div(classes: 'about-portrait', [
-          img(
-            src: siteAvatar,
-            alt: siteName,
-            classes: 'about-portrait__image',
-            attributes: const {'width': '160', 'height': '160'},
-          ),
-          p(classes: 'about-portrait__meta', [.text(location)]),
-          p(classes: 'about-portrait__meta about-portrait__meta--live', [.text(availability)]),
+    return div(
+      classes: 'section section--split',
+      attributes: const {'data-motion': 'reveal'},
+      [
+        div(classes: 'section-header', [
+          h2(classes: 'section-title', [.text(sectionWhoIAm)]),
+          div(classes: 'about-portrait', [
+            img(
+              src: siteAvatar,
+              alt: siteName,
+              classes: 'about-portrait__image',
+              attributes: const {'width': '160', 'height': '160'},
+            ),
+            p(classes: 'about-portrait__meta', [.text(location)]),
+            p(classes: 'about-portrait__meta about-portrait__meta--live', [.text(availability)]),
+          ]),
         ]),
-      ]),
-      div(classes: 'section-content', [
-        p(classes: 'about-intro', [.text(sectionAboutSubtitle)]),
-        div(classes: 'about-text', [
-          for (final paragraph in paragraphs) p([.text(paragraph)]),
+        div(classes: 'section-content', [
+          p(classes: 'about-intro', [.text(sectionAboutSubtitle)]),
+          div(classes: 'about-text', [
+            for (final paragraph in paragraphs) p([.text(paragraph)]),
+          ]),
+          div(classes: 'about-stats', [
+            _Stat(value: '5+', label: statYearsExperience),
+            _Stat(value: '14+', label: statProjectsShipped),
+            _Stat(value: '3', label: statContinentsServed),
+          ]),
         ]),
-        div(classes: 'about-stats', [
-          _Stat(value: '5+', label: statYearsExperience),
-          _Stat(value: '14+', label: statProjectsShipped),
-          _Stat(value: '3', label: statContinentsServed),
-        ]),
-      ]),
-    ]);
+      ],
+    );
   }
 }
 
@@ -206,14 +216,18 @@ class _ServicesSection extends StatelessComponent {
 
   @override
   Component build(BuildContext context) {
-    return div(classes: 'section section--split', [
-      div(classes: 'section-header', [
-        h2(classes: 'section-title', [.text(sectionWhatIDo)]),
-      ]),
-      div(classes: 'services-grid', [
-        for (final service in services) _ServiceCard(service: service),
-      ]),
-    ]);
+    return div(
+      classes: 'section section--split',
+      attributes: const {'data-motion': 'reveal'},
+      [
+        div(classes: 'section-header', [
+          h2(classes: 'section-title', [.text(sectionWhatIDo)]),
+        ]),
+        div(classes: 'services-grid', [
+          for (final service in services) _ServiceCard(service: service),
+        ]),
+      ],
+    );
   }
 }
 
@@ -240,20 +254,24 @@ class _ClientsSection extends StatelessComponent {
 
   @override
   Component build(BuildContext context) {
-    return div(classes: 'section section--split', [
-      div(classes: 'section-header', [
-        h2(classes: 'section-title', [.text(sectionTrustedBy)]),
-      ]),
-      div(classes: 'clients-grid', [
-        for (final client in clients)
-          if (client.effectiveLogo != null)
-            a(
-              href: client.url,
-              attributes: const {'target': '_blank', 'rel': 'noopener noreferrer'},
-              [img(src: client.effectiveLogo!, alt: client.name, classes: 'client-logo')],
-            ),
-      ]),
-    ]);
+    return div(
+      classes: 'section section--split',
+      attributes: const {'data-motion': 'reveal'},
+      [
+        div(classes: 'section-header', [
+          h2(classes: 'section-title', [.text(sectionTrustedBy)]),
+        ]),
+        div(classes: 'clients-grid', [
+          for (final client in clients)
+            if (client.effectiveLogo != null)
+              a(
+                href: client.url,
+                attributes: const {'target': '_blank', 'rel': 'noopener noreferrer'},
+                [img(src: client.effectiveLogo!, alt: client.name, classes: 'client-logo')],
+              ),
+        ]),
+      ],
+    );
   }
 }
 
@@ -268,12 +286,16 @@ class _TestimonialsSection extends StatelessComponent {
 
   @override
   Component build(BuildContext context) {
-    return div(classes: 'section section--split', [
-      div(classes: 'section-header', [
-        h2(classes: 'section-title', [.text(sectionWhatPeopleSay)]),
-      ]),
-      TestimonialsCarousel(localeCode: localeCode),
-    ]);
+    return div(
+      classes: 'section section--split',
+      attributes: const {'data-motion': 'reveal'},
+      [
+        div(classes: 'section-header', [
+          h2(classes: 'section-title', [.text(sectionWhatPeopleSay)]),
+        ]),
+        TestimonialsCarousel(localeCode: localeCode),
+      ],
+    );
   }
 }
 
@@ -287,7 +309,7 @@ class _SelectedWork extends StatelessComponent {
 
   final String title;
   final String viewAll;
-  final List<Project> projects;
+  final List<({Project project, int index})> projects;
   final String projectsHref;
 
   @override
@@ -297,22 +319,41 @@ class _SelectedWork extends StatelessComponent {
         h2(classes: 'section-title', [.text(title)]),
         a(href: projectsHref, classes: 'text-link', [.text(viewAll)]),
       ]),
-      div(classes: 'selected-work__grid', [
-        for (final (index, project) in projects.indexed)
-          a(href: '$projectsHref#project-$index', classes: 'work-preview', [
-            img(
-              src: project.image!,
-              alt: project.title,
-              classes: 'work-preview__image',
-              attributes: const {'loading': 'lazy', 'width': '640', 'height': '360'},
-            ),
-            div(classes: 'work-preview__caption', [
-              h3([.text(project.title)]),
-              span(attributes: const {'aria-hidden': 'true'}, [.text('↗')]),
-            ]),
-            p(classes: 'work-preview__tech', [.text(project.tech.join(' / '))]),
+      // Darkroom-inspired sticky wipe stack (Apple pacing: one plate per beat).
+      div(
+        classes: 'work-stack',
+        attributes: {'aria-label': title},
+        [
+          div(classes: 'work-stack__pin', [
+            for (final entry in projects)
+              a(
+                href: '$projectsHref#project-${entry.index}',
+                classes: 'work-stack__plate',
+                attributes: {'aria-label': entry.project.title},
+                [
+                  img(
+                    src: entry.project.image!,
+                    alt: '',
+                    classes: 'work-stack__image',
+                    attributes: const {
+                      'loading': 'lazy',
+                      'width': '1600',
+                      'height': '900',
+                      'aria-hidden': 'true',
+                    },
+                  ),
+                  div(classes: 'work-stack__veil', attributes: const {'aria-hidden': 'true'}, []),
+                  div(classes: 'work-stack__caption', [
+                    h3(classes: 'work-stack__title', [.text(entry.project.title)]),
+                    p(classes: 'work-stack__tech', [
+                      .text(entry.project.tech.take(4).join('  ·  ')),
+                    ]),
+                  ]),
+                ],
+              ),
           ]),
-      ]),
+        ],
+      ),
     ]);
   }
 }

@@ -128,6 +128,7 @@ class App extends StatelessComponent {
                   ),
                   meta(name: 'robots', content: robotsContent),
                   script(src: '/theme.js?v=2', defer: true),
+                  script(src: '/motion.js?v=1', defer: true),
                   // Plausible analytics
                   script(
                     src: 'https://stats.aquiles.dev/js/pa-72E8qMm_ZzdUZJw4uBtzt.js',
