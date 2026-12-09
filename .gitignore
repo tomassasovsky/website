@@ -31,3 +31,5 @@ lib/main.server.options.dart
 
 .claude-code/
 .dart_tool/
+
+.taste-skill/chrome-shots/

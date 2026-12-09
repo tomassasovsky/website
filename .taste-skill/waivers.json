@@ -1,0 +1,6 @@
+[
+  {
+    "id": "assets",
+    "reason": "Plausible analytics script host is blocked in this checker environment (ERR_BLOCKED_BY_ORB); the tag remains the client's live analytics."
+  }
+]

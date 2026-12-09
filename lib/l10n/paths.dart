@@ -10,6 +10,8 @@ abstract final class AppPaths {
 
   static String contact(AppLocale locale) => '/${locale.languageCode}/contact';
 
+  static String bookMeeting(AppLocale locale) => '/${locale.languageCode}/book-meeting';
+
   static String newTestimonial(AppLocale locale) => '/${locale.languageCode}/new-testimonial';
 
   /// Same path with a different locale prefix (first segment).

@@ -52,11 +52,13 @@ class AppLocalizationsEs extends AppLocalizations
   // Translations
   @override
   String get heroIntro =>
-      'Desarrollo apps móviles, los backends que las hacen funcionar y herramientas de código abierto para otros desarrolladores.';
+      'Diseño y entrego apps Flutter, las APIs detrás y herramientas open source que los equipos reutilizan. Catorce productos lanzados con clientes en tres continentes.';
   @override
-  String get selectedWork => 'Proyectos destacados';
+  String get heroHeadline => 'Ingeniería Flutter y de producto para equipos de producto';
   @override
-  String get viewAllProjects => 'Todos los proyectos';
+  String get selectedWork => 'Proyectos seleccionados';
+  @override
+  String get viewAllProjects => 'Ver todos los proyectos';
   @override
   String get menuLabel => 'Menú';
   @override
@@ -72,7 +74,7 @@ class AppLocalizationsEs extends AppLocalizations
   @override
   String get closeProject => 'Cerrar proyecto';
   @override
-  String get metaTitleHome => 'Sobre — Tomás Sasovsky';
+  String get metaTitleHome => 'Ingeniero Flutter — Tomás Sasovsky';
   @override
   String get metaTitleProjects => 'Proyectos — Tomás Sasovsky';
   @override
@@ -90,11 +92,23 @@ class AppLocalizationsEs extends AppLocalizations
   @override
   String get navContact => 'Contacto';
   @override
-  String get heroBadge => 'Disponible para nuevas oportunidades';
+  String get navBook => 'Agendar reunión';
   @override
-  String get heroPrimaryCta => 'Hablemos →';
+  String get navWork => 'Trabajo';
   @override
-  String get heroSecondaryCta => 'Ver mi trabajo';
+  String get navServices => 'Servicios';
+  @override
+  String get heroBadge => 'Abierto a nuevo trabajo de producto';
+  @override
+  String get heroPrimaryCta => 'Agendar reunión';
+  @override
+  String get heroSecondaryCta => 'Ver los proyectos';
+  @override
+  String get heroFloatLabel => 'Entregados';
+  @override
+  String get heroFloatValue => '14+ productos';
+  @override
+  String get heroFloatDetail => 'Apps, APIs y herramientas open source';
   @override
   String get statYearsExperience => 'Años de experiencia';
   @override
@@ -104,23 +118,58 @@ class AppLocalizationsEs extends AppLocalizations
   @override
   String get statBugsSquashed => 'Bugs aplastados';
   @override
-  String get sectionAbout => 'Acerca de mí';
+  String get sectionAbout => 'Sobre';
   @override
-  String get sectionWhoIAm => 'Quién soy';
+  String get sectionWhoIAm => 'Equipos de producto y entrega';
   @override
-  String get sectionAboutSubtitle => 'Ingeniero, constructor, contribuyente de código abierto.';
+  String get sectionAboutSubtitle =>
+      'Equipos de producto que necesitan un ingeniero senior que entrega de punta a punta.';
   @override
   String get sectionServices => 'Servicios';
   @override
-  String get sectionWhatIDo => 'Lo que hago';
+  String get sectionWhatIDo => 'Servicios de ingeniería';
   @override
-  String get sectionExperience => 'Experiencia';
+  String get sectionExperience => 'Clientes';
   @override
-  String get sectionTrustedBy => 'Confían en mí';
+  String get sectionTrustedBy => 'Equipos clientes';
   @override
-  String get sectionTestimonials => 'Testimonios';
+  String get sectionTestimonials => 'Referencias';
   @override
-  String get sectionWhatPeopleSay => 'Lo que dicen las personas';
+  String get sectionWhatPeopleSay => 'Referencias de clientes';
+  @override
+  String get chaptersTitle => 'Capítulos de productos del portafolio';
+  @override
+  String get chaptersLead =>
+      'Portadas reales de apps que ayudé a lanzar: wallets, video deportivo y estudio en el exterior.';
+  @override
+  String get chapter0Title => 'SportsVisio Manager';
+  @override
+  String get chapter0Body =>
+      'Publicá horarios y subí video de partido para que SportsVisio convierta el material en stats y highlights.';
+  @override
+  String get chapter1Title => 'APIConnect';
+  @override
+  String get chapter1Body =>
+      'App de consumidor para API Abroad con CI/CD de producción, auth segura y un onboarding claro.';
+  @override
+  String get chapter2Title => 'TAZA Express';
+  @override
+  String get chapter2Body =>
+      'Pedido de comida y seguimiento de entrega con mapas y estados de orden predecibles.';
+  @override
+  String get statementText =>
+      'Llevo un producto desde la primera pantalla Flutter hasta un backend estable, y dejo al equipo con código que puede seguir entregando.';
+  @override
+  String get closeTitle => 'Agendar reunión';
+  @override
+  String get closeLead =>
+      'Contame del producto. Elegimos un horario y salimos con el siguiente paso claro.';
+  @override
+  String get footerLede => 'Ingeniero senior Flutter y backend en Buenos Aires.';
+  @override
+  String get footerColWork => 'Trabajo';
+  @override
+  String get footerColConnect => 'Conectar';
   @override
   String get portfolioLabel => 'Portafolio';
   @override
@@ -518,9 +567,10 @@ extension on AppLocalizationsEs {
   dynamic _flatMapFunction(String path) {
     return switch (path) {
       'heroIntro' =>
-        'Desarrollo apps móviles, los backends que las hacen funcionar y herramientas de código abierto para otros desarrolladores.',
-      'selectedWork' => 'Proyectos destacados',
-      'viewAllProjects' => 'Todos los proyectos',
+        'Diseño y entrego apps Flutter, las APIs detrás y herramientas open source que los equipos reutilizan. Catorce productos lanzados con clientes en tres continentes.',
+      'heroHeadline' => 'Ingeniería Flutter y de producto para equipos de producto',
+      'selectedWork' => 'Proyectos seleccionados',
+      'viewAllProjects' => 'Ver todos los proyectos',
       'menuLabel' => 'Menú',
       'themeToggle' => 'Cambiar tema de color',
       'skipToContent' => 'Ir al contenido',
@@ -528,7 +578,7 @@ extension on AppLocalizationsEs {
       'nextTestimonial' => 'Siguiente testimonio',
       'testimonialNumber' => ({required Object number}) => 'Testimonio ${number}',
       'closeProject' => 'Cerrar proyecto',
-      'metaTitleHome' => 'Sobre — Tomás Sasovsky',
+      'metaTitleHome' => 'Ingeniero Flutter — Tomás Sasovsky',
       'metaTitleProjects' => 'Proyectos — Tomás Sasovsky',
       'metaTitleContact' => 'Contacto — Tomás Sasovsky',
       'metaTitleBookMeeting' => 'Agendar reunión — Tomás Sasovsky',
@@ -537,22 +587,49 @@ extension on AppLocalizationsEs {
       'navAbout' => 'Sobre',
       'navProjects' => 'Proyectos',
       'navContact' => 'Contacto',
-      'heroBadge' => 'Disponible para nuevas oportunidades',
-      'heroPrimaryCta' => 'Hablemos →',
-      'heroSecondaryCta' => 'Ver mi trabajo',
+      'navBook' => 'Agendar reunión',
+      'navWork' => 'Trabajo',
+      'navServices' => 'Servicios',
+      'heroBadge' => 'Abierto a nuevo trabajo de producto',
+      'heroPrimaryCta' => 'Agendar reunión',
+      'heroSecondaryCta' => 'Ver los proyectos',
+      'heroFloatLabel' => 'Entregados',
+      'heroFloatValue' => '14+ productos',
+      'heroFloatDetail' => 'Apps, APIs y herramientas open source',
       'statYearsExperience' => 'Años de experiencia',
       'statProjectsShipped' => 'Proyectos entregados',
       'statContinentsServed' => 'Continentes atendidos',
       'statBugsSquashed' => 'Bugs aplastados',
-      'sectionAbout' => 'Acerca de mí',
-      'sectionWhoIAm' => 'Quién soy',
-      'sectionAboutSubtitle' => 'Ingeniero, constructor, contribuyente de código abierto.',
+      'sectionAbout' => 'Sobre',
+      'sectionWhoIAm' => 'Equipos de producto y entrega',
+      'sectionAboutSubtitle' =>
+        'Equipos de producto que necesitan un ingeniero senior que entrega de punta a punta.',
       'sectionServices' => 'Servicios',
-      'sectionWhatIDo' => 'Lo que hago',
-      'sectionExperience' => 'Experiencia',
-      'sectionTrustedBy' => 'Confían en mí',
-      'sectionTestimonials' => 'Testimonios',
-      'sectionWhatPeopleSay' => 'Lo que dicen las personas',
+      'sectionWhatIDo' => 'Servicios de ingeniería',
+      'sectionExperience' => 'Clientes',
+      'sectionTrustedBy' => 'Equipos clientes',
+      'sectionTestimonials' => 'Referencias',
+      'sectionWhatPeopleSay' => 'Referencias de clientes',
+      'chaptersTitle' => 'Capítulos de productos del portafolio',
+      'chaptersLead' =>
+        'Portadas reales de apps que ayudé a lanzar: wallets, video deportivo y estudio en el exterior.',
+      'chapter0Title' => 'SportsVisio Manager',
+      'chapter0Body' =>
+        'Publicá horarios y subí video de partido para que SportsVisio convierta el material en stats y highlights.',
+      'chapter1Title' => 'APIConnect',
+      'chapter1Body' =>
+        'App de consumidor para API Abroad con CI/CD de producción, auth segura y un onboarding claro.',
+      'chapter2Title' => 'TAZA Express',
+      'chapter2Body' =>
+        'Pedido de comida y seguimiento de entrega con mapas y estados de orden predecibles.',
+      'statementText' =>
+        'Llevo un producto desde la primera pantalla Flutter hasta un backend estable, y dejo al equipo con código que puede seguir entregando.',
+      'closeTitle' => 'Agendar reunión',
+      'closeLead' =>
+        'Contame del producto. Elegimos un horario y salimos con el siguiente paso claro.',
+      'footerLede' => 'Ingeniero senior Flutter y backend en Buenos Aires.',
+      'footerColWork' => 'Trabajo',
+      'footerColConnect' => 'Conectar',
       'portfolioLabel' => 'Portafolio',
       'projectsHeading' => 'Proyectos',
       'projectsSubtitle' =>

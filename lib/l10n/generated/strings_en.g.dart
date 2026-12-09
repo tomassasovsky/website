@@ -46,15 +46,18 @@ class AppLocalizations with BaseTranslations<AppLocale, AppLocalizations> {
 
   // Translations
 
-  /// en: 'I build mobile apps, the backends that power them, and open-source tools for other developers.'
+  /// en: 'I design and ship Flutter apps, the APIs behind them, and open-source tools teams reuse. Fourteen products launched with clients on three continents.'
   String get heroIntro =>
-      'I build mobile apps, the backends that power them, and open-source tools for other developers.';
+      'I design and ship Flutter apps, the APIs behind them, and open-source tools teams reuse. Fourteen products launched with clients on three continents.';
 
-  /// en: 'Selected work'
-  String get selectedWork => 'Selected work';
+  /// en: 'Flutter and product engineering for product teams'
+  String get heroHeadline => 'Flutter and product engineering for product teams';
 
-  /// en: 'All projects'
-  String get viewAllProjects => 'All projects';
+  /// en: 'Selected projects'
+  String get selectedWork => 'Selected projects';
+
+  /// en: 'See all projects'
+  String get viewAllProjects => 'See all projects';
 
   /// en: 'Menu'
   String get menuLabel => 'Menu';
@@ -77,8 +80,8 @@ class AppLocalizations with BaseTranslations<AppLocale, AppLocalizations> {
   /// en: 'Close project'
   String get closeProject => 'Close project';
 
-  /// en: 'About — Tomás Sasovsky'
-  String get metaTitleHome => 'About — Tomás Sasovsky';
+  /// en: 'Flutter engineer for hire — Tomás Sasovsky'
+  String get metaTitleHome => 'Flutter engineer for hire — Tomás Sasovsky';
 
   /// en: 'Projects — Tomás Sasovsky'
   String get metaTitleProjects => 'Projects — Tomás Sasovsky';
@@ -104,14 +107,32 @@ class AppLocalizations with BaseTranslations<AppLocale, AppLocalizations> {
   /// en: 'Contact'
   String get navContact => 'Contact';
 
-  /// en: 'Available for new opportunities'
-  String get heroBadge => 'Available for new opportunities';
+  /// en: 'Book a meeting'
+  String get navBook => 'Book a meeting';
 
-  /// en: 'Let's talk →'
-  String get heroPrimaryCta => 'Let\'s talk →';
+  /// en: 'Work'
+  String get navWork => 'Work';
 
-  /// en: 'See my work'
-  String get heroSecondaryCta => 'See my work';
+  /// en: 'Services'
+  String get navServices => 'Services';
+
+  /// en: 'Open for new product work'
+  String get heroBadge => 'Open for new product work';
+
+  /// en: 'Book a meeting'
+  String get heroPrimaryCta => 'Book a meeting';
+
+  /// en: 'See the projects'
+  String get heroSecondaryCta => 'See the projects';
+
+  /// en: 'Shipped'
+  String get heroFloatLabel => 'Shipped';
+
+  /// en: '14+ products'
+  String get heroFloatValue => '14+ products';
+
+  /// en: 'Apps, APIs, and open-source tools'
+  String get heroFloatDetail => 'Apps, APIs, and open-source tools';
 
   /// en: 'Years experience'
   String get statYearsExperience => 'Years experience';
@@ -125,32 +146,81 @@ class AppLocalizations with BaseTranslations<AppLocale, AppLocalizations> {
   /// en: 'Bugs squashed'
   String get statBugsSquashed => 'Bugs squashed';
 
-  /// en: 'About me'
-  String get sectionAbout => 'About me';
+  /// en: 'About'
+  String get sectionAbout => 'About';
 
-  /// en: 'Who I am'
-  String get sectionWhoIAm => 'Who I am';
+  /// en: 'Product teams and shipping'
+  String get sectionWhoIAm => 'Product teams and shipping';
 
-  /// en: 'Engineer, builder, open-source contributor.'
-  String get sectionAboutSubtitle => 'Engineer, builder, open-source contributor.';
+  /// en: 'Product teams that need a senior engineer who ships end to end.'
+  String get sectionAboutSubtitle =>
+      'Product teams that need a senior engineer who ships end to end.';
 
   /// en: 'Services'
   String get sectionServices => 'Services';
 
-  /// en: 'What I do'
-  String get sectionWhatIDo => 'What I do';
+  /// en: 'Engineering services'
+  String get sectionWhatIDo => 'Engineering services';
 
-  /// en: 'Experience'
-  String get sectionExperience => 'Experience';
+  /// en: 'Clients'
+  String get sectionExperience => 'Clients';
 
-  /// en: 'Trusted by'
-  String get sectionTrustedBy => 'Trusted by';
+  /// en: 'Client teams'
+  String get sectionTrustedBy => 'Client teams';
 
-  /// en: 'Testimonials'
-  String get sectionTestimonials => 'Testimonials';
+  /// en: 'References'
+  String get sectionTestimonials => 'References';
 
-  /// en: 'What people say'
-  String get sectionWhatPeopleSay => 'What people say';
+  /// en: 'Client references'
+  String get sectionWhatPeopleSay => 'Client references';
+
+  /// en: 'Portfolio product chapters'
+  String get chaptersTitle => 'Portfolio product chapters';
+
+  /// en: 'Real covers from apps I helped ship: wallets, sports video, and study abroad.'
+  String get chaptersLead =>
+      'Real covers from apps I helped ship: wallets, sports video, and study abroad.';
+
+  /// en: 'SportsVisio Manager'
+  String get chapter0Title => 'SportsVisio Manager';
+
+  /// en: 'Publish schedules and upload game video so SportsVisio can turn footage into stats and highlights.'
+  String get chapter0Body =>
+      'Publish schedules and upload game video so SportsVisio can turn footage into stats and highlights.';
+
+  /// en: 'APIConnect'
+  String get chapter1Title => 'APIConnect';
+
+  /// en: 'Consumer app for API Abroad with production CI/CD, secure auth, and a clear onboarding path.'
+  String get chapter1Body =>
+      'Consumer app for API Abroad with production CI/CD, secure auth, and a clear onboarding path.';
+
+  /// en: 'TAZA Express'
+  String get chapter2Title => 'TAZA Express';
+
+  /// en: 'Food ordering and delivery tracking with map integrations and predictable order states.'
+  String get chapter2Body =>
+      'Food ordering and delivery tracking with map integrations and predictable order states.';
+
+  /// en: 'I take a product from the first Flutter screen to a stable backend, then leave the team with code they can keep shipping.'
+  String get statementText =>
+      'I take a product from the first Flutter screen to a stable backend, then leave the team with code they can keep shipping.';
+
+  /// en: 'Book a meeting'
+  String get closeTitle => 'Book a meeting';
+
+  /// en: 'Tell me about the product. We pick a time and leave with a clear next step.'
+  String get closeLead =>
+      'Tell me about the product. We pick a time and leave with a clear next step.';
+
+  /// en: 'Senior Flutter and backend engineer in Buenos Aires.'
+  String get footerLede => 'Senior Flutter and backend engineer in Buenos Aires.';
+
+  /// en: 'Work'
+  String get footerColWork => 'Work';
+
+  /// en: 'Connect'
+  String get footerColConnect => 'Connect';
 
   /// en: 'Portfolio'
   String get portfolioLabel => 'Portfolio';
@@ -717,9 +787,10 @@ extension on AppLocalizations {
   dynamic _flatMapFunction(String path) {
     return switch (path) {
       'heroIntro' =>
-        'I build mobile apps, the backends that power them, and open-source tools for other developers.',
-      'selectedWork' => 'Selected work',
-      'viewAllProjects' => 'All projects',
+        'I design and ship Flutter apps, the APIs behind them, and open-source tools teams reuse. Fourteen products launched with clients on three continents.',
+      'heroHeadline' => 'Flutter and product engineering for product teams',
+      'selectedWork' => 'Selected projects',
+      'viewAllProjects' => 'See all projects',
       'menuLabel' => 'Menu',
       'themeToggle' => 'Toggle color theme',
       'skipToContent' => 'Skip to content',
@@ -727,7 +798,7 @@ extension on AppLocalizations {
       'nextTestimonial' => 'Next testimonial',
       'testimonialNumber' => ({required Object number}) => 'Testimonial ${number}',
       'closeProject' => 'Close project',
-      'metaTitleHome' => 'About — Tomás Sasovsky',
+      'metaTitleHome' => 'Flutter engineer for hire — Tomás Sasovsky',
       'metaTitleProjects' => 'Projects — Tomás Sasovsky',
       'metaTitleContact' => 'Contact — Tomás Sasovsky',
       'metaTitleBookMeeting' => 'Book a meeting — Tomás Sasovsky',
@@ -736,22 +807,47 @@ extension on AppLocalizations {
       'navAbout' => 'About',
       'navProjects' => 'Projects',
       'navContact' => 'Contact',
-      'heroBadge' => 'Available for new opportunities',
-      'heroPrimaryCta' => 'Let\'s talk →',
-      'heroSecondaryCta' => 'See my work',
+      'navBook' => 'Book a meeting',
+      'navWork' => 'Work',
+      'navServices' => 'Services',
+      'heroBadge' => 'Open for new product work',
+      'heroPrimaryCta' => 'Book a meeting',
+      'heroSecondaryCta' => 'See the projects',
+      'heroFloatLabel' => 'Shipped',
+      'heroFloatValue' => '14+ products',
+      'heroFloatDetail' => 'Apps, APIs, and open-source tools',
       'statYearsExperience' => 'Years experience',
       'statProjectsShipped' => 'Projects shipped',
       'statContinentsServed' => 'Continents served',
       'statBugsSquashed' => 'Bugs squashed',
-      'sectionAbout' => 'About me',
-      'sectionWhoIAm' => 'Who I am',
-      'sectionAboutSubtitle' => 'Engineer, builder, open-source contributor.',
+      'sectionAbout' => 'About',
+      'sectionWhoIAm' => 'Product teams and shipping',
+      'sectionAboutSubtitle' => 'Product teams that need a senior engineer who ships end to end.',
       'sectionServices' => 'Services',
-      'sectionWhatIDo' => 'What I do',
-      'sectionExperience' => 'Experience',
-      'sectionTrustedBy' => 'Trusted by',
-      'sectionTestimonials' => 'Testimonials',
-      'sectionWhatPeopleSay' => 'What people say',
+      'sectionWhatIDo' => 'Engineering services',
+      'sectionExperience' => 'Clients',
+      'sectionTrustedBy' => 'Client teams',
+      'sectionTestimonials' => 'References',
+      'sectionWhatPeopleSay' => 'Client references',
+      'chaptersTitle' => 'Portfolio product chapters',
+      'chaptersLead' =>
+        'Real covers from apps I helped ship: wallets, sports video, and study abroad.',
+      'chapter0Title' => 'SportsVisio Manager',
+      'chapter0Body' =>
+        'Publish schedules and upload game video so SportsVisio can turn footage into stats and highlights.',
+      'chapter1Title' => 'APIConnect',
+      'chapter1Body' =>
+        'Consumer app for API Abroad with production CI/CD, secure auth, and a clear onboarding path.',
+      'chapter2Title' => 'TAZA Express',
+      'chapter2Body' =>
+        'Food ordering and delivery tracking with map integrations and predictable order states.',
+      'statementText' =>
+        'I take a product from the first Flutter screen to a stable backend, then leave the team with code they can keep shipping.',
+      'closeTitle' => 'Book a meeting',
+      'closeLead' => 'Tell me about the product. We pick a time and leave with a clear next step.',
+      'footerLede' => 'Senior Flutter and backend engineer in Buenos Aires.',
+      'footerColWork' => 'Work',
+      'footerColConnect' => 'Connect',
       'portfolioLabel' => 'Portfolio',
       'projectsHeading' => 'Projects',
       'projectsSubtitle' =>

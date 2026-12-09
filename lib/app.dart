@@ -98,22 +98,31 @@ class App extends StatelessComponent {
                 : 'noindex, nofollow, noai, noimageai';
 
             return .fragment([
-              Document.html(attributes: {'lang': locale.languageCode}),
+              Document.html(
+                attributes: {
+                  'lang': locale.languageCode,
+                  'data-type': 'service',
+                  'data-radius': 'soft',
+                  'data-buttons': 'block',
+                  'data-motion': '',
+                },
+              ),
               Document.head(
                 children: [
-                  // Inline script: apply stored theme immediately to prevent flash
+                  meta(name: 'page-type', content: 'service'),
+                  meta(name: 'site-kind', content: 'other'),
+                  meta(name: 'theme-color', content: '#f7f9f8'),
+                  // Inline script: theme + hero entrance / moments safety marks before paint
                   script(
                     content:
-                        "(function(){var t='light';try{if(localStorage.getItem('theme')==='dark')t='dark';}catch(e){}document.documentElement.setAttribute('data-theme',t);})();",
+                        "(function(){var t='light';try{if(localStorage.getItem('theme')==='dark')t='dark';}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.classList.add('m-enter','mo-js');setTimeout(function(){document.documentElement.classList.add('m-enter-done');},700);setTimeout(function(){document.documentElement.classList.add('mo-safe');},2500);})();",
                   ),
-                  // Favicon (svg for modern browsers; ico for legacy / auto-requests)
                   link(rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg'),
                   link(
                     rel: 'icon',
                     href: '/favicon.ico',
                     attributes: const {'sizes': 'any'},
                   ),
-                  // Keep one canonical URL per locale path and expose alternates.
                   link(rel: 'canonical', href: canonicalPath),
                   for (final path in alternatePaths)
                     link(
@@ -127,8 +136,27 @@ class App extends StatelessComponent {
                     attributes: const {'hreflang': 'x-default'},
                   ),
                   meta(name: 'robots', content: robotsContent),
-                  script(src: '/theme.js?v=2', defer: true),
-                  // Plausible analytics
+                  link(rel: 'stylesheet', href: '/assets/taste/system.css'),
+                  link(rel: 'stylesheet', href: '/assets/taste/layout.css'),
+                  link(rel: 'stylesheet', href: '/assets/taste/motion/motion.css'),
+                  link(rel: 'stylesheet', href: '/styles.css?v=13'),
+                  link(
+                    rel: 'modulepreload',
+                    href: '/assets/taste/moments/moments.js',
+                  ),
+                  link(
+                    rel: 'modulepreload',
+                    href: '/assets/taste/moments/lib.js',
+                  ),
+                  script(src: '/theme.js?v=3', defer: true),
+                  script(
+                    src: '/assets/taste/motion/motion.js',
+                    attributes: const {'type': 'module'},
+                  ),
+                  script(
+                    src: '/assets/taste/moments/moments.js',
+                    attributes: const {'type': 'module'},
+                  ),
                   script(
                     src: 'https://stats.aquiles.dev/js/pa-72E8qMm_ZzdUZJw4uBtzt.js',
                     async: true,
@@ -142,10 +170,9 @@ class App extends StatelessComponent {
               LocaleScope(
                 locale: locale,
                 strings: strings,
-                child: div(classes: 'site-wrapper', [
-                  a(href: '$canonicalPath#main-content', classes: 'skip-link', [.text(strings.skipToContent)]),
+                child: .fragment([
                   const NavBar(),
-                  main_(id: 'main-content', attributes: const {'tabindex': '-1'}, [child]),
+                  main_(id: 'top', attributes: const {'tabindex': '-1'}, [child]),
                   const Footer(),
                 ]),
               ),

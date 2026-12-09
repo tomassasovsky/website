@@ -1,0 +1,25 @@
+{
+  "palettes": [
+    "teal-on-paper"
+  ],
+  "types": [
+    "schibsted"
+  ],
+  "dealt": [
+    "schibsted",
+    "lora",
+    "rethink"
+  ],
+  "moments": [
+    {
+      "id": "photo-chapters",
+      "at": "2026-12-09T16:30:09.580Z",
+      "seed": "e5f733eb"
+    },
+    {
+      "id": "word-highlight",
+      "at": "2026-12-09T16:30:09.580Z",
+      "seed": "e5f733eb"
+    }
+  ]
+}

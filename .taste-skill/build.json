@@ -1,0 +1,10 @@
+{
+ "page": null,
+ "dir": "/home/ubuntu/taste-work/site",
+ "kind": "service",
+ "start": "2026-12-09T16:30:08.631Z",
+ "by": "start.mjs",
+ "url": "http://localhost:8090/en",
+ "category": "Flutter and product engineering",
+ "primary": "Book a meeting"
+}
