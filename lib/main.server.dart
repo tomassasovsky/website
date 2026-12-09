@@ -38,7 +38,7 @@ void main() {
         css.import(
           'https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;550;600;700&display=swap',
         ),
-        css.import('/styles.css?v=21'),
+        css.import('/styles.css?v=23'),
       ],
       body: ProviderScope(
         sync: [projectsFilterProvider.syncWith(kProjectsFilterSyncId)],

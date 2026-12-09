@@ -133,8 +133,8 @@ class _Hero extends StatelessComponent {
         div(classes: 'hero__media-veil', []),
       ]),
       div(classes: 'hero__content container', [
-        p(classes: 'hero__role', [.text(role)]),
         h1(classes: 'hero__name', [.text(siteName)]),
+        p(classes: 'hero__tagline', [.text(role)]),
         p(classes: 'hero__intro', [.text(intro)]),
         div(classes: 'hero__actions', [
           a(href: projectsHref, classes: 'btn btn-primary', [.text(secondaryCta)]),
@@ -145,7 +145,6 @@ class _Hero extends StatelessComponent {
             href: featuredHref,
             classes: 'hero__featured',
             [
-              span(classes: 'hero__featured-label', [.text('Featured')]),
               span(classes: 'hero__featured-title', [.text(featured.title)]),
             ],
           ),
